@@ -1,0 +1,181 @@
+[
+  {
+    "command": [
+      "C:\\Users\\LENOVO\\.platformio\\packages\\toolchain-gccmingw32\\bin\\g++.exe",
+      "-std=c++11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-I",
+      "D:\\OUED\\ESP32_LoRa_Project\\ESP32_LoRa_Project\\01_NodeB_Sender\\NodeB_Sender",
+      "D:\\OUED\\ESP32_LoRa_Project\\ESP32_LoRa_Project\\phase2\\tests\\analog_sensor_test.cpp",
+      "-o",
+      "D:\\OUED\\ESP32_LoRa_Project\\ESP32_LoRa_Project\\phase5\\.build\\analog_sensor_test.exe"
+    ],
+    "returncode": 0,
+    "output": ""
+  },
+  {
+    "command": [
+      "D:\\OUED\\ESP32_LoRa_Project\\ESP32_LoRa_Project\\phase5\\.build\\analog_sensor_test.exe"
+    ],
+    "returncode": 0,
+    "output": "PASS: ADC values, noise, steps, rails, stale and recovery, calibration validation and independent simulated reboot\n"
+  },
+  {
+    "command": [
+      "C:\\Users\\LENOVO\\.platformio\\packages\\toolchain-gccmingw32\\bin\\g++.exe",
+      "-std=c++11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-I",
+      "D:\\OUED\\ESP32_LoRa_Project\\ESP32_LoRa_Project\\01_NodeB_Sender\\NodeB_Sender",
+      "D:\\OUED\\ESP32_LoRa_Project\\ESP32_LoRa_Project\\phase3\\tests\\acoustic_test.cpp",
+      "-o",
+      "D:\\OUED\\ESP32_LoRa_Project\\ESP32_LoRa_Project\\phase5\\.build\\acoustic_test.exe"
+    ],
+    "returncode": 0,
+    "output": ""
+  },
+  {
+    "command": [
+      "D:\\OUED\\ESP32_LoRa_Project\\ESP32_LoRa_Project\\phase5\\.build\\acoustic_test.exe"
+    ],
+    "returncode": 0,
+    "output": "PASS: acoustic alignment, 250/500 ms DSP, numerical limits, faults, recovery and calibration\n"
+  },
+  {
+    "command": [
+      "C:\\Users\\LENOVO\\.platformio\\packages\\toolchain-gccmingw32\\bin\\g++.exe",
+      "-std=c++11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-I",
+      "D:\\OUED\\ESP32_LoRa_Project\\ESP32_LoRa_Project\\01_NodeB_Sender\\NodeB_Sender",
+      "D:\\OUED\\ESP32_LoRa_Project\\ESP32_LoRa_Project\\phase4\\tests\\scheduling_test.cpp",
+      "-o",
+      "D:\\OUED\\ESP32_LoRa_Project\\ESP32_LoRa_Project\\phase5\\.build\\scheduling_test.exe"
+    ],
+    "returncode": 0,
+    "output": ""
+  },
+  {
+    "command": [
+      "D:\\OUED\\ESP32_LoRa_Project\\ESP32_LoRa_Project\\phase5\\.build\\scheduling_test.exe"
+    ],
+    "returncode": 0,
+    "output": "PASS: independent schedules, rollover, missed slots, radio stalls, immutable snapshots, freshness and reboot\n"
+  },
+  {
+    "command": [
+      "C:\\Users\\LENOVO\\.platformio\\packages\\toolchain-gccmingw32\\bin\\g++.exe",
+      "-std=c++14",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-I",
+      "D:\\OUED\\ESP32_LoRa_Project\\ESP32_LoRa_Project\\01_NodeB_Sender\\NodeB_Sender",
+      "-I",
+      "D:\\OUED\\sentine-master\\sentine-master\\firmware\\include",
+      "-I",
+      "D:\\OUED\\sentine-master\\sentine-master\\firmware\\.pio\\libdeps\\markaz\\ArduinoJson\\src",
+      "D:\\OUED\\ESP32_LoRa_Project\\ESP32_LoRa_Project\\phase5\\tests\\compatibility_test.cpp",
+      "-o",
+      "D:\\OUED\\ESP32_LoRa_Project\\ESP32_LoRa_Project\\phase5\\.build\\compatibility_test.exe"
+    ],
+    "returncode": 0,
+    "output": ""
+  },
+  {
+    "command": [
+      "D:\\OUED\\ESP32_LoRa_Project\\ESP32_LoRa_Project\\phase5\\.build\\compatibility_test.exe"
+    ],
+    "returncode": 0,
+    "output": "example={\"humidity\":30,\"raindrop\":20,\"water_level\":0,\"rain_sound\":-40,\"boot\":\"testboot1\",\"seq\":1,\"ms\":9000,\"age_ms\":1010}\nPASS actual MARKAZ parser, engine, replay guard; serializer, timing, mode records, airtime and fault cases\n"
+  },
+  {
+    "command": [
+      "C:\\Users\\LENOVO\\.platformio\\packages\\toolchain-gccmingw32\\bin\\g++.exe",
+      "-std=c++11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-I",
+      "D:\\OUED\\ESP32_LoRa_Project\\ESP32_LoRa_Project\\phase5\\tests\\stubs",
+      "-I",
+      "D:\\OUED\\ESP32_LoRa_Project\\ESP32_LoRa_Project\\01_NodeB_Sender\\NodeB_Sender",
+      "D:\\OUED\\ESP32_LoRa_Project\\ESP32_LoRa_Project\\phase5\\tests\\modes_test.cpp",
+      "-o",
+      "D:\\OUED\\ESP32_LoRa_Project\\ESP32_LoRa_Project\\phase5\\.build\\modes_test.exe"
+    ],
+    "returncode": 0,
+    "output": ""
+  },
+  {
+    "command": [
+      "D:\\OUED\\ESP32_LoRa_Project\\ESP32_LoRa_Project\\phase5\\.build\\modes_test.exe"
+    ],
+    "returncode": 0,
+    "output": "PASS actual link commands, explicit bands, timeout, mode restore, off, storage failures and profile/corrupt-record locks\n"
+  },
+  {
+    "command": [
+      "C:\\Users\\LENOVO\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+      "D:\\OUED\\ESP32_LoRa_Project\\ESP32_LoRa_Project\\phase1\\tests\\run_tests.py",
+      "--cxx",
+      "C:\\Users\\LENOVO\\.platformio\\packages\\toolchain-gccmingw32\\bin\\g++.exe"
+    ],
+    "returncode": 0,
+    "output": "PASS: acquisition scenarios, calibration records, timing and recovery\nPASS: actual sender calibration commands and simulated Preferences/reboot\ntest_crypto_and_radio_unchanged (__main__.Compatibility.test_crypto_and_radio_unchanged) ... ok\ntest_sender_gpio_assignments (__main__.Compatibility.test_sender_gpio_assignments) ... ok\ntest_wire_layout (__main__.Compatibility.test_wire_layout) ... ok\ntest_workspace_scope (__main__.Compatibility.test_workspace_scope) ... ok\ntest_fault_depth_is_null_raw_preserved (__main__.Dashboard.test_fault_depth_is_null_raw_preserved) ... ok\ntest_invalid_and_missing_payload (__main__.Dashboard.test_invalid_and_missing_payload) ... ok\ntest_stale_telemetry_is_invalid (__main__.Dashboard.test_stale_telemetry_is_invalid) ... ok\ntest_valid_zero_and_water (__main__.Dashboard.test_valid_zero_and_water) ... ok\n\n----------------------------------------------------------------------\nRan 8 tests in 2.183s\n\nOK\n"
+  },
+  {
+    "command": [
+      "C:\\Users\\LENOVO\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+      "D:\\OUED\\ESP32_LoRa_Project\\ESP32_LoRa_Project\\phase2\\tests\\test_analog_dashboard.py"
+    ],
+    "returncode": 0,
+    "output": "test_bad_raw_percent_and_flags (__main__.AnalogDashboard.test_bad_raw_percent_and_flags) ... ok\ntest_channel_flags_independent_and_valid_zero (__main__.AnalogDashboard.test_channel_flags_independent_and_valid_zero) ... ok\ntest_stale_preserves_only_diagnostics (__main__.AnalogDashboard.test_stale_preserves_only_diagnostics) ... ok\n\n----------------------------------------------------------------------\nRan 3 tests in 0.003s\n\nOK\n"
+  },
+  {
+    "command": [
+      "C:\\Users\\LENOVO\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+      "D:\\OUED\\ESP32_LoRa_Project\\ESP32_LoRa_Project\\phase3\\tests\\test_dashboard.py"
+    ],
+    "returncode": 0,
+    "output": "test_rejects_invalid_fields_and_disconnected_telemetry (__main__.AcousticTelemetry.test_rejects_invalid_fields_and_disconnected_telemetry) ... ok\ntest_valid_floor_and_zero_peak (__main__.AcousticTelemetry.test_valid_floor_and_zero_peak) ... ok\n\n----------------------------------------------------------------------\nRan 2 tests in 0.000s\n\nOK\n"
+  },
+  {
+    "command": [
+      "C:\\Users\\LENOVO\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+      "D:\\OUED\\ESP32_LoRa_Project\\ESP32_LoRa_Project\\phase5\\tests\\test_profile.py"
+    ],
+    "returncode": 0,
+    "output": "test_distance_and_index (__main__.ProfileTests.test_distance_and_index) ... ok\ntest_invalid_profiles (__main__.ProfileTests.test_invalid_profiles) ... ok\ntest_reference_refused_without_writing (__main__.ProfileTests.test_reference_refused_without_writing) ... ok\ntest_whitelist_and_stable_fingerprint (__main__.ProfileTests.test_whitelist_and_stable_fingerprint) ... ok\n\n----------------------------------------------------------------------\nRan 4 tests in 0.004s\n\nOK\n"
+  },
+  {
+    "command": [
+      "C:/Users/LENOVO/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node.exe",
+      "D:\\OUED\\ESP32_LoRa_Project\\ESP32_LoRa_Project\\phase1\\tests\\dashboard_test.js"
+    ],
+    "returncode": 0,
+    "output": "PASS: actual dashboard script renders all statuses, valid zero, raw diagnostics and stale data\n"
+  },
+  {
+    "command": [
+      "C:/Users/LENOVO/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node.exe",
+      "D:\\OUED\\ESP32_LoRa_Project\\ESP32_LoRa_Project\\phase2\\tests\\dashboard_test.js"
+    ],
+    "returncode": 0,
+    "output": "PASS: analog dashboard preserves valid zero and hides fault and stale percentages\n"
+  },
+  {
+    "command": [
+      "C:/Users/LENOVO/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node.exe",
+      "D:\\OUED\\ESP32_LoRa_Project\\ESP32_LoRa_Project\\phase3\\tests\\dashboard_test.js"
+    ],
+    "returncode": 0,
+    "output": "PASS: acoustic display distinguishes valid low audio from invalid or stale telemetry\n"
+  }
+]

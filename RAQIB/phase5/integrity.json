@@ -1,0 +1,29 @@
+{
+  "before_tests": {
+    "protected_count": 3134,
+    "actual_count": 3134,
+    "missing": [],
+    "added": [],
+    "modified": [],
+    "original_zip_mismatches": [],
+    "pass_integrity": true
+  },
+  "after_tests": {
+    "protected_count": 3134,
+    "actual_count": 3134,
+    "missing": [],
+    "added": [],
+    "modified": [],
+    "original_zip_mismatches": [],
+    "pass_integrity": true
+  },
+  "closure": {
+    "protected_count": 3134,
+    "actual_count": 3134,
+    "missing": [],
+    "added": [],
+    "modified": [],
+    "original_zip_mismatches": [],
+    "pass_integrity": true
+  }
+}

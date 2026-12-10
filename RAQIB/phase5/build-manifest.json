@@ -1,0 +1,35 @@
+{
+  "builds": [
+    {
+      "build": "Production sender, locked profile",
+      "flash": 479596,
+      "ram": 29512,
+      "log": "sender-build.log"
+    },
+    {
+      "build": "Sender, synthetic active MARKAZ profile",
+      "flash": 479656,
+      "ram": 29512,
+      "log": "active-profile-build.log"
+    },
+    {
+      "build": "Unchanged Node A receiver",
+      "flash": 411016,
+      "ram": 26384,
+      "log": "receiver-build.log"
+    }
+  ],
+  "modified_existing": [
+    "01_NodeB_Sender/NodeB_Sender/analog_sensor.h",
+    "01_NodeB_Sender/NodeB_Sender/NodeB_Sender.ino",
+    "01_NodeB_Sender/NodeB_Sender/water_level.h"
+  ],
+  "validation_subprocesses": 17,
+  "toolchain": {
+    "esp32": "3.3.12",
+    "radiolib": "8.0.0",
+    "fqbn": "esp32:esp32:heltec_wifi_lora_32_V3"
+  },
+  "hardware_validated": false,
+  "live_profile_confirmed": false
+}

@@ -1,0 +1,19 @@
+{
+  "sender": {
+    "bytes": 470304,
+    "sha256": "2aa017613f38e28a1ea228fb50297280188a6feeecf3be86a852240b18142eb6"
+  },
+  "receiver": {
+    "bytes": 411168,
+    "sha256": "aef420d07ab6f82de3cc4ff2fdceae173ca2c79825247522045006a2dc7b4f07"
+  },
+  "source_sha256": {
+    "01_NodeB_Sender/NodeB_Sender/acoustic.h": "1b6c654289e1ff317e2f7593aaa787d2ccf7ae71202c390b54c272c4e58c42b6",
+    "01_NodeB_Sender/NodeB_Sender/acoustic_runtime.h": "594be009603e3437b42bd59429677fb3d304c6fd242a87913f9bed5c772f0a75",
+    "01_NodeB_Sender/NodeB_Sender/acquisition_state.h": "1ead73504c21bb1f18d3618d8323bebba83393d098958bad11b05fe7ba76a72e",
+    "01_NodeB_Sender/NodeB_Sender/analog_runtime.h": "a6d02c279045859ee8f89e49a5a87c26ee6d818f766d06889fb336e771e488e5",
+    "01_NodeB_Sender/NodeB_Sender/analog_sensor.h": "2dbf59664bfb8798b6bc0579ebbfa178b95183f9ab9aad6fb68905fc8a33c865",
+    "01_NodeB_Sender/NodeB_Sender/NodeB_Sender.ino": "39b4f938946e36dcc761e2a3e9e73c828ac55d416a9a6849129eccfcd7edde58",
+    "01_NodeB_Sender/NodeB_Sender/water_level.h": "e6b9b3e0f44d4192ad07f781d742e28edf470e5138de80425f8b8fa0aecd2c97"
+  }
+}

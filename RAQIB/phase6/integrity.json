@@ -1,0 +1,57 @@
+{
+  "before": {
+    "protected_count": 3134,
+    "actual_count": 3134,
+    "missing": [],
+    "added": [],
+    "modified": [],
+    "original_zip_mismatches": [],
+    "pass_integrity": true
+  },
+  "before_tests": {
+    "protected_count": 3134,
+    "actual_count": 3134,
+    "missing": [],
+    "added": [],
+    "modified": [],
+    "original_zip_mismatches": [],
+    "pass_integrity": true,
+    "directories": {
+      "expected": 653,
+      "actual": 653,
+      "added": [],
+      "missing": []
+    }
+  },
+  "after_tests": {
+    "protected_count": 3134,
+    "actual_count": 3134,
+    "missing": [],
+    "added": [],
+    "modified": [],
+    "original_zip_mismatches": [],
+    "pass_integrity": true,
+    "directories": {
+      "expected": 653,
+      "actual": 653,
+      "added": [],
+      "missing": []
+    }
+  },
+  "closure": {
+    "protected_count": 3134,
+    "actual_count": 3134,
+    "missing": [],
+    "added": [],
+    "modified": [],
+    "original_zip_mismatches": [],
+    "pass_integrity": true,
+    "directories": {
+      "expected": 653,
+      "actual": 653,
+      "added": [],
+      "missing": []
+    }
+  },
+  "production_source_unchanged_from_phase5": true
+}

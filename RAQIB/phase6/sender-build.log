@@ -1,0 +1,5 @@
+D:\OUED\ESP32_LoRa_Project\ESP32_LoRa_Project\01_NodeB_Sender\NodeB_Sender\NodeB_Sender.ino:220:16: warning: 'int32_t getI32LE(const uint8_t*)' defined but not used [-Wunused-function]
+  220 | static int32_t getI32LE(const uint8_t *p) { return (int32_t)getU32LE(p); }
+      |                ^~~~~~~~
+Sketch uses 479596 bytes (14%) of program storage space. Maximum is 3342336 bytes.
+Global variables use 29512 bytes (9%) of dynamic memory, leaving 298168 bytes for local variables. Maximum is 327680 bytes.

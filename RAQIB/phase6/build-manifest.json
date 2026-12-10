@@ -1,0 +1,21 @@
+{
+  "builds": [
+    {
+      "target": "sender",
+      "program_bytes": 479596,
+      "static_ram_bytes": 29512
+    },
+    {
+      "target": "receiver",
+      "program_bytes": 411016,
+      "static_ram_bytes": 26384
+    }
+  ],
+  "subprocesses": 19,
+  "esp32_core": "3.3.12",
+  "radiolib": "8.0.0",
+  "target": "esp32:esp32:heltec_wifi_lora_32_V3",
+  "production_source_modified": false,
+  "physical_validation": false,
+  "active_profile": false
+}

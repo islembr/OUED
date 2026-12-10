@@ -1,0 +1,91 @@
+{
+  "documents_read": [
+    {
+      "path": "config/example.json",
+      "sha256": "74709ba3514fa24e375cef4acfe33916358ad25f4a9825cc9be0c04bf94fea6f"
+    },
+    {
+      "path": "examples/raqib_raw.json",
+      "sha256": "87f2b9225497e707e2ce38ff233049edc6b0138c1ab8c154dd2c746792e5c4f0"
+    },
+    {
+      "path": "examples/raqib_with_metadata.json",
+      "sha256": "d53eb9656e7ddde1b9d237905efbc3842bf71d878fd26f2e1115eca876d58ca9"
+    },
+    {
+      "path": "firmware/platformio.ini",
+      "sha256": "ac2d4f68a09b45557afe007121bc85224cc0e1e1b5d8d750b2f3099b66699499"
+    },
+    {
+      "path": "HARIS_INTERFACE.md",
+      "sha256": "51eb7c4570440773a173814f5f39f4280c447805511198ea06d66bf9a5a9aabd"
+    },
+    {
+      "path": "MANIFEST.json",
+      "sha256": "3b72d86f3af1c00f15b6e88f9308e73827c579dad32fbcb1e553ab4fdbe77903"
+    },
+    {
+      "path": "package.json",
+      "sha256": "54e15279c16214c13c7c195052890e81a36e68d4b90a7b450d0945568999574a"
+    },
+    {
+      "path": "RAQIB_INTERFACE.md",
+      "sha256": "b411afd5fbecf3e0a2c91b74b209f660c58cdbb9a06bdeabb5807da20332aab5"
+    },
+    {
+      "path": "README.md",
+      "sha256": "5c767bccaedf85aa91f1f604816836b4e1749adce1ff68b9268e00f158664ac6"
+    },
+    {
+      "path": "SOURCES.md",
+      "sha256": "d99a81eedb279c19d682960a2efb6615273bd835bc904263b123918f5cf86925"
+    },
+    {
+      "path": "VALIDATION.md",
+      "sha256": "3fa835199b163e96b79088543240f45235d234a92659c98a58dc4bd581decfeb"
+    }
+  ],
+  "config_candidates": [
+    {
+      "path": "config/example.json",
+      "values": {
+        "version": 3,
+        "board": "heltec_wifi_lora_32_V3",
+        "test_mode": false,
+        "radio_confirmed": false,
+        "frequency_mhz": null,
+        "bandwidth_khz": 125,
+        "spreading_factor": 7,
+        "coding_rate": 5,
+        "sync_word": 18,
+        "preamble_symbols": 8,
+        "crc": true,
+        "invert_iq": false,
+        "tx_dbm": 5,
+        "expected_interval_seconds": null,
+        "stale_seconds": 90,
+        "humidity_unit": "unknown",
+        "raindrop_unit": "unknown",
+        "water_unit": "unknown",
+        "rain_sound_unit": "unknown",
+        "haris_enabled": false
+      },
+      "authoritative_active": false,
+      "reason": "example or fixture, not an operator-confirmed deployed profile"
+    },
+    {
+      "path": "MANIFEST.json",
+      "values": {
+        "version": "3.0.0"
+      },
+      "authoritative_active": false,
+      "reason": "example or fixture, not an operator-confirmed deployed profile"
+    }
+  ],
+  "active_file_presence": {
+    "config/local.json": false,
+    "config/private.json": false,
+    "firmware/include/local_config.h": false
+  },
+  "conclusion": "No authoritative active deployment profile found; live build logs explicitly use synthetic settings in VALIDATION.md"
+}

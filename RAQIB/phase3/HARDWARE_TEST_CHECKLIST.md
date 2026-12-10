@@ -1,0 +1,12 @@
+# RAQIB Phase 3 hardware checklist
+
+The following checks are pending on physical hardware. Use the matched RAQIB sender and receiver for bench tests. Record board and module revisions, window length, observed values and firmware versions.
+
+- [ ] Verify INMP441 3.3 V supply, ground, SCK to GPIO6, WS to GPIO7, SD to GPIO41 and L/R tied low. Check that SD has the bias recommended for the breakout and its high-impedance periods. Inspect cable length and grounding.
+- [ ] Scope 16 kHz WS, nominal 1.024 MHz bit clock, 32 bit clocks per slot, and the one-clock Philips data offset. Confirm the active left slot and signed 24-bit alignment with a known signal or captured bus data.
+- [ ] Compare 250 and 500 ms builds with quiet background and a repeatable tone. Log stability, clipping count, responsiveness and actual capture frequency. Check zero and very quiet conditions remain distinguishable from a reported acquisition fault.
+- [ ] Increase a controlled stimulus to check overload handling without exceeding the module rating. Observe rail counts and verify an unavailable display on the receiver and dashboard when clipping is detected. Check recovery after reducing the stimulus.
+- [ ] Use a bench fixture or debugger to trigger startup failure, a short read, a DMA overrun, and a stopped worker. Verify faults and stale measurements surface promptly and a fresh complete window is required after recovery. Compare a disconnected SD input and a deliberately wrong slot with silence. Stop SCK and WS before removing INMP441 power. Record cases that remain indistinguishable from silence. [TDK INMP441 datasheet](https://product.tdk.com/system/files/dam/doc/product/sw_piezo/mic/mems-mic/data_sheet/inmp441.pdf)
+- [ ] Collect and confirm a quiet baseline. Reboot the sender and verify restoration, then test recalibration, a rejected noisy proposal, an expired confirmation, and confirmed reset. Verify absolute dBFS is independent of the baseline and relative dB disappears after reset.
+- [ ] Observe ultrasonic and ADC sampling during audio capture, LoRa handshake, radio retries and rekey. Measure timing, LoRa RTT, DMA overrun count, stack high-water mark and minimum heap. Repeat at both window lengths.
+- [ ] Check valid low sound and invalid acoustic data alongside valid zero water depth and dry rain/soil values. Verify the matched receiver OLED and dashboard distinguish unavailable readings from valid readings. Disconnect receiver USB and confirm the dashboard hides stale acoustic data.

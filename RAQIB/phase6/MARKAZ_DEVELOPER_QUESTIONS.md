@@ -1,0 +1,16 @@
+# Information required from the MARKAZ developer
+
+Please supply a sanitized, versioned description of the **already active** deployment, not the example or synthetic build profile. Do not include Wi-Fi/MQTT credentials, private configuration, keys or signatures derived from production keys.
+
+1. Does an enabled live MARKAZ deployment currently exist? Which firmware/config ID and public profile hash is actually on the board? The supplied package has no local profile and radio is disabled. If no external enabled deployment exists, this is a blocker under the read-only constraint.
+2. Confirm exact MHz, BW kHz, SF, CR denominator, RadioLib 8-bit sync word, preamble symbols, CRC, IQ inversion, explicit header, TX dBm, TCXO and RF-switch expectations; identify all boards' actual RF variants, antennas and approved site/channel/occupancy constraints.
+3. Which units are active for each of humidity, raindrop, water_level and rain_sound? Provide rain dry/wet reference values and direction, sound quiet/strong references and any index mapping. Are RAQIB's confirmed relative soil/plate percentages accepted? No VWC, mm/h or dB SPL is available.
+4. Is water input depth or distance? Confirm reference zero, mounting datum, accepted distance envelope, warning/high/urgent/overflow depths, history duration, recovery time/hysteresis and ETA policy. Can controlled bench thresholds be tested without any receiver modification, or must tests use its existing installed thresholds?
+5. Is the documented one-second audio RMS a hard requirement or a suggested contract? RAQIB currently reports DC-removed 500 ms dBFS windows. Confirm whether those values and calibration references are compatible.
+6. Confirm expected telemetry interval, stale timeout, allowed jitter, channel occupancy, number of tolerated lost frames and maximum acceptable detection-to-warning delay. What packet lengths/RF settings were validated? Is the selected profile sustainable with RAQIB's airtime gate and HARRIS status cap?
+7. Is one RAQIB transmitter expected per MARKAZ? The existing global SourceGuard retires boot IDs when another identity appears; alternating multiple independent RAQIB nodes is not a supported multiplexing contract. A required multi-source deployment may be a blocker.
+8. Confirm per-field null acceptance, held-warning behavior, source-clock/epoch semantics and the desired operator response to a fresh all-null packet versus total communication loss. Are these fault distinctions sufficient for supervised integration?
+9. Is HARRIS enabled and already paired? What hardware/application receives status, which challenge/heartbeat/TTL/recovery timings apply, and which observations distinguish receipt from display/voice execution? The included Heltec link diagnostic reports displayed=false/played=false and has no actuator/audio/display implementation.
+10. Who will supervise the isolated bench test, log MARKAZ reception/alerts, observe actual HARRIS output and sign off voltage, RF timing, range/collision/loss and fault/recovery results? Which residual unauthenticated RAQIB-JSON risks are accepted for this controlled test?
+
+All changes remain on RAQIB. If the requested live behavior would require changing protected MARKAZ/HARRIS code/configuration, record it as a blocker.

@@ -1,0 +1,58 @@
+{
+  "images": {
+    "sender": {
+      "path": "phase5\\.build\\sender\\NodeB_Sender.ino.bin",
+      "sha256": "12809a633f67406fcbd9f68a6a7ef6018c2d76fdfda13797b96e80361dda47fe",
+      "esp_chip_id": 9
+    },
+    "active_compile_only": {
+      "path": "phase5\\.build\\active-profile\\NodeB_Sender.ino.bin",
+      "sha256": "139d983b964456712e78e25ccf92cbe446932fdd46d14691f4ec91423c3ce390",
+      "esp_chip_id": 9
+    },
+    "receiver": {
+      "path": "phase5\\.build\\receiver\\NodeA_Receiver.ino.bin",
+      "sha256": "f92f0bdec70a38fca2bfdbe4dedf3be2a327b1e36a11afed0e586f9d75af143a",
+      "esp_chip_id": 9
+    }
+  },
+  "files": {
+    "01_NodeB_Sender/NodeB_Sender/acoustic.h": "1b6c654289e1ff317e2f7593aaa787d2ccf7ae71202c390b54c272c4e58c42b6",
+    "01_NodeB_Sender/NodeB_Sender/acoustic_runtime.h": "594be009603e3437b42bd59429677fb3d304c6fd242a87913f9bed5c772f0a75",
+    "01_NodeB_Sender/NodeB_Sender/acquisition_state.h": "1ead73504c21bb1f18d3618d8323bebba83393d098958bad11b05fe7ba76a72e",
+    "01_NodeB_Sender/NodeB_Sender/analog_runtime.h": "a6d02c279045859ee8f89e49a5a87c26ee6d818f766d06889fb336e771e488e5",
+    "01_NodeB_Sender/NodeB_Sender/analog_sensor.h": "07bf62dc3ad9c73a96fa99b7b9f981353f2b9aa85cb8725b355967ab7a3d694f",
+    "01_NodeB_Sender/NodeB_Sender/link_runtime.h": "9eeab3521d20ec76a242e2e6a0b782c239b0a3fcb2887e4f78c17092b19cd20d",
+    "01_NodeB_Sender/NodeB_Sender/markaz_profile.h": "1db1cac2a031a36d6dd14743c7ad0ffc870dd56c7e5d897a8bd5a5585c96dcd3",
+    "01_NodeB_Sender/NodeB_Sender/markaz_telemetry.h": "0dfb41f380b33879498154a3df75369d58d8c6b21cdd28f8f930f651e79c0301",
+    "01_NodeB_Sender/NodeB_Sender/NodeB_Sender.ino": "df28127d4c1f7ad925a1c508239551c684d79ed4b1fd7b6827ef98d73da53572",
+    "01_NodeB_Sender/NodeB_Sender/water_level.h": "335c5a91096b9326be0a00b2c571af35335a749322c8d4ac2e57d4f2742db483",
+    "phase5/active-profile-build.log": "43c65b825fbe67b41229f7b671eed427aeb364177232de5e1744661fc8245eb8",
+    "phase5/build-manifest.json": "0b3a376ffc28df7bea7a842c02b10aec5c78b621b0752d7f6062d4706c2d8f62",
+    "phase5/closure_check.py": "891a2574af8c86e271aab78caa340ff4cac1af49878169ceb1f75ba3b1073f7f",
+    "phase5/COMPATIBILITY_TESTS.md": "effdb1300759c023d9b1a65a96d459fb0103133add70736dd9b3d2e2104ea642",
+    "phase5/CONFIGURATION_GUIDE.md": "0001f5b956a75f63f3bac9106addb56e3c18d07b1c3991f773d197bf03f91c48",
+    "phase5/configure_profile.py": "b262b774331570212f4c6be4df9f9a6354fedeb34317eafde209f0d1fb8e4ba6",
+    "phase5/entry_hashes.json": "7e5c2c1e3544f08e18411d1065926f5edc6ed115cc794a903131d54bb71fa84e",
+    "phase5/HARDWARE_TEST_CHECKLIST.md": "ecb01fc4056a8c954ec60fd13b977cd13c109d79ba5468a653a27f2d980c21d5",
+    "phase5/integrity.json": "7aca4dcd5da918a8d284e792480db7044b0fa194ff3b57c8c1208024e4c6078d",
+    "phase5/MARKAZ_PROTOCOL.md": "00083b05349678dcc57a7f2f2d86009f029bcfbe0bb697a6042ea5bd8f9d6071",
+    "phase5/RADIO_CONFIGURATION.md": "0813daaa772e80dfa47f5039012f3480c1674a3a1a7a56a97968d2b364b47c8f",
+    "phase5/receiver-build.log": "b2c560e19eba05eb3f0a3cd4ce3fd308bbafc78230110cff3d5d007cdb81f5e4",
+    "phase5/RESULTS.md": "0fd4b0713a4424b7d5480f87468a9c11ff3a9eb3eba348d0cf39c216dec3a0a7",
+    "phase5/run_validation.py": "1b15aa8169f9b64c12667e0420bfe0005b30b4463536bcd50f8b974b533eb304",
+    "phase5/SECURITY_MODES.md": "1c5d2465c6b3765e8e7df9ebcd045479d174d59f5d87176c09d5fe4a7795c742",
+    "phase5/sender-build.log": "079d1e5b7ee69733c0d3310fd8fe220011344e9f3f6653c9a4dda46aead7ccb0",
+    "phase5/stage_active_build.py": "5afd6d429a4c047f038d65eb7512b671de04b3eded29d2fdc49eba8b9602c03f",
+    "phase5/TELEMETRY_SCHEMA.md": "9048e041cbf7200cfa87bcef3a82cae2261941b351b08a6d6db3db114811c50b",
+    "phase5/test-results.json": "0a1a0ef4c664c15c08c21df73627131383e941f61901112252805d0aa78351f9",
+    "phase5/tests/compatibility_test.cpp": "d29ddfe18fd69eda15c04e4556c0689f19471ecf360b94e5e0bba2b9402cc3bb",
+    "phase5/tests/modes_test.cpp": "8f665b1fe22aaa3fc293d923758e04cdb5853d4929b33ac6135beda09ba9cfd8",
+    "phase5/tests/stubs/Arduino.h": "99312271e758906326c0e5dd0f717bebf7e3b9997976499ac98f5a23f5c4c808",
+    "phase5/tests/stubs/esp_system.h": "35500d96ebf9d7d7bc8904b9a65cb13826d2ef6f976f5bbaa0498bcd0381e9ea",
+    "phase5/tests/stubs/Preferences.h": "a3c42669595c3f5ce2018c8502f4ad23392c4fcc2f5af16b02d1c53d50c93e43",
+    "phase5/tests/test_profile.py": "cd29779e9aa67ca718c13e8cb56f520dadccf535c896368c12022522b22563b3",
+    "phase5/validation.log": "0dbb62e27ac68c37478088b192ad026dc3a2163b80bf09037c1f69574ec1067f",
+    "phase5/write_reports.py": "d01e8cbf720bc86908437b592b07deab1eaaf55820576e2f1a9894a98851cc85"
+  }
+}

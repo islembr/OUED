@@ -1,0 +1,9 @@
+# Private secure-pair provisioning
+
+Run `python tools/provision_keys.py` from RAQIB before compiling either sketch. It generates one cryptographically random32-byte PSK using Python's OS-backed secrets module and writes identical ignored `secrets.local.h` files beside the sender/receiver. Neither header is published. Existing headers cause a refusal; they are never silently overwritten. Both `secrets.example.h` templates are deliberately non-buildable and contain no usable example key.
+
+For release preparation, the original local pair's matching hardcoded keys were migrated unchanged into these local headers. The private legacy key file and older sketches remain on the user's computer and are excluded from Git. No key bytes are printed or embedded in reports, scripts, commits or public examples. The public firmware source contains only an include, preserving PSK symbol/type and the original handshake/encryption/framing behavior.
+
+Provision both matching boards together or distribute their matching local header through an approved private channel. Do not copy a production key into a README, issue, chat, screenshot or commit. To rotate, stop both nodes in an isolated setup, privately back up/remove their local headers deliberately, generate a new pair and recompile/reflash both under supervision. Local header copies and backups remain ignored. Avoid changing only one board. If filesystem failure interrupts generation, inspect/reconcile both private headers before compiling; the tool does not promise an atomic transaction spanning two directories.
+
+Headers enter compiled firmware: firmware dumps/binaries can expose a PSK. Consequently no compiled images, build caches or preprocessing outputs are published. HARRIS keys and MARKAZ network credentials are neither needed nor requested by this mechanism. Direct MARKAZ JSON still has no application-layer authentication/encryption.

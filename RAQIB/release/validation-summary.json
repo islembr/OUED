@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-10",
+  "test_subprocesses": 20,
+  "all_passed": true,
+  "skipped": [],
+  "protected": {
+    "files": 3134,
+    "directories": 653,
+    "added": 0,
+    "deleted": 0,
+    "modified": 0,
+    "original_zip_match": true
+  },
+  "builds": {
+    "sender": {
+      "program_bytes": 479596,
+      "static_ram_bytes": 29512
+    },
+    "receiver": {
+      "program_bytes": 411016,
+      "static_ram_bytes": 26384
+    }
+  },
+  "core": "3.3.12",
+  "radiolib": "8.0.0",
+  "hardware_validated": false
+}

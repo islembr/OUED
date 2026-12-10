@@ -1,0 +1,30 @@
+{
+  "01_NodeB_Sender\\NodeB_Sender\\NodeB_Sender.ino": {
+    "crypto_sha256": "11b24f30e48755699d17d7ad2598281485761e245961639a04535f2788bcdcd8",
+    "radio_defines": [
+      "#define RF_FREQ_HZ      433920000UL   // 433.92 MHz",
+      "#define RF_BW_HZ        500000UL      // 500 kHz (fast/low-latency mode; 125 kHz = longer range, ~111ms)",
+      "#define RF_SF           6             // spreading factor (6=very fast/lowest latency, 7=balanced, 12=longest range)",
+      "#define RF_CR           5             // coding rate 4/5",
+      "#define RF_SYNC_WORD    0x12",
+      "#define RF_POWER_DBM    5             // TX power. Raise BOTH nodes together for longer range tests.",
+      "#define RF_PREAMBLE     8"
+    ],
+    "radio_init_sha256": "dee456c75eeb66b5eb6611fe07457f40538eb4e559fc5ce8e32399a85bec42ed",
+    "provisioned_crypto_sha256": "0eb79ae485c22e57719041bfb6713c39e12a0b9fab3a997d88da5c8b962d51a4"
+  },
+  "02_NodeA_Receiver\\NodeA_Receiver.ino": {
+    "crypto_sha256": "5694448daa3132e9a7ae69d4c56d3fa775b88a8ccba5d10fd7d4432ff4804485",
+    "radio_defines": [
+      "#define RF_FREQ_HZ      433920000UL   // 433.92 MHz",
+      "#define RF_BW_HZ        500000UL      // 500 kHz (fast/low-latency mode; 125 kHz = longer range, ~111ms)",
+      "#define RF_SF           6             // spreading factor (6=very fast/lowest latency, 7=balanced, 12=longest range)",
+      "#define RF_CR           5             // coding rate 4/5",
+      "#define RF_SYNC_WORD    0x12",
+      "#define RF_POWER_DBM    5             // TX power. Raise BOTH nodes together for longer range tests.",
+      "#define RF_PREAMBLE     8"
+    ],
+    "radio_init_sha256": "2ffe5ef15fd2a26693b242fd5b57a853e1606e7af160fefbfef974aa2c644aa9",
+    "provisioned_crypto_sha256": "0fc8c1e23e68eacac06369cc6b0ca8849f6251a2fedd76c6cbd69acd18b68080"
+  }
+}
